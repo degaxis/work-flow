@@ -261,7 +261,7 @@ PostgreSQL is the analytical serving layer.
 
 The Gold layer uses a **Star Schema**.
 
-![Star Schema](docs/images/03-star-schema.svg)
+![Star Schema](docs/images/03-star-schema.jpeg.jpeg)
 
 ## Why Star Schema?
 
