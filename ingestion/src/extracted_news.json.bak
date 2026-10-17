@@ -1,0 +1,744 @@
+[
+  {
+    "id": "a81b7fbc-edde-4d7a-8c8a-19d3be887d29",
+    "extracted_at": "2026-10-15T03:26:07",
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v3-erd",
+    "needs_review": [
+      "non_criminal_but_has_suspect_or_incident"
+    ],
+    "dim_news": {
+      "source_news_id": "a81b7fbc-edde-4d7a-8c8a-19d3be887d29",
+      "title": "وزارة الداخلية تنظم إحتفالاً لمجندى هيئة الشرطة بمناسبة يوم محو الأميّة",
+      "publication_date": null,
+      "source_url": null,
+      "image_url": null,
+      "section_id": null,
+      "paragraphs_count": null,
+      "raw_text_reference": "sample_news.json#a81b7fbc-edde-4d7a-8c8a-19d3be887d29",
+      "ingested_at": null
+    },
+    "dim_date": null,
+    "dim_location": {
+      "governorate": null,
+      "city": null,
+      "district": null,
+      "police_station": null,
+      "region": null,
+      "country": "مصر",
+      "location_text": null
+    },
+    "dim_crime_type": {
+      "crime_category": "non_criminal",
+      "crime_subcategory": "غير جنائي",
+      "crime_type": "غير جنائي",
+      "description": null
+    },
+    "secondary_crimes": [],
+    "dim_event": {
+      "event_type": "administrative",
+      "event_description": "تنظيم وزارة الداخلية احتفالاً بمناسبة يوم محو الأمية لمجندى هيئة الشرطة"
+    },
+    "persons": [],
+    "items": [],
+    "fact_incident": {
+      "incident_count": 1,
+      "suspect_count": null,
+      "victim_count": null,
+      "injury_count": null,
+      "death_count": null,
+      "arrested_count": null,
+      "financial_value": null,
+      "financial_value_basis": null,
+      "legal_action": null,
+      "investigation_status": "not_stated",
+      "incident_date_text": null,
+      "description": "نظمت وزارة الداخلية احتفالاً بمناسبة يوم محو الأمية لمجندى هيئة الشرطة بحضور قيادات أمنية وممثلين من الهيئة العامة لتعليم الكبار والمنطقة الروتارية.",
+      "seized_item_count": 0,
+      "is_criminal_incident": false
+    }
+  },
+  {
+    "id": "933343fc-8566-438b-a03e-53bd06b1a9e5",
+    "extracted_at": "2026-10-15T03:26:08",
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v3-erd",
+    "needs_review": [
+      "item_quantity_without_unit"
+    ],
+    "dim_news": {
+      "source_news_id": "933343fc-8566-438b-a03e-53bd06b1a9e5",
+      "title": "القضاء على بؤرة إجرامية شديدة الخطورة تخصص نشاط عناصرها الإجرامى فى ممارسة أعمال البلطجة وفرض السيطرة والإتاوات على ملاك الأراضى",
+      "publication_date": null,
+      "source_url": null,
+      "image_url": null,
+      "section_id": null,
+      "paragraphs_count": null,
+      "raw_text_reference": "sample_news.json#933343fc-8566-438b-a03e-53bd06b1a9e5",
+      "ingested_at": null
+    },
+    "dim_date": null,
+    "dim_location": {
+      "governorate": "الجيزة",
+      "city": null,
+      "district": null,
+      "police_station": "قسم شرطة ثان الشيخ زايد",
+      "region": "القاهرة الكبرى",
+      "country": "مصر",
+      "location_text": "منطقة زراعية بدائرة قسم شرطة ثان الشيخ زايد"
+    },
+    "dim_crime_type": {
+      "crime_category": "violence_assault",
+      "crime_subcategory": "بلطجة وإكراه",
+      "crime_type": "ممارسة أعمال البلطجة وفرض سيطرة وإتاوات على ملاك الأراضي",
+      "description": "العناصر ارتكبت أعمال بلطجة وفرض سيطرة على مالكي الأراضي وجمع إتاوات غير مشروعة."
+    },
+    "secondary_crimes": [
+      {
+        "crime_category": "weapons_firearms",
+        "crime_type": "حيازة سلاح ناري غير مرخص"
+      }
+    ],
+    "dim_event": {
+      "event_type": "armed_clash",
+      "event_description": "تم تبادل إطلاق النار بين عناصر بؤرة إجرامية وعناصر الأمن في منطقة زراعية بدائرة قسم شرطة ثان الشيخ زايد بالجيزة."
+    },
+    "persons": [
+      {
+        "person_role": "suspect",
+        "count": 10,
+        "person_description": "عناصر جنائية شديدة الخطورة سبق إتهامهم والحكم عليهم في جنايات مخدرات، سرقة بالإكراه، شروع في قتل، سلاح ناري، عاهة مستديمة، تبوير أرض زراعية",
+        "gender": "mixed",
+        "age": null,
+        "occupation": null,
+        "has_criminal_record": true,
+        "description": null,
+        "residence_location": {
+          "governorate": "الجيزة",
+          "city": null,
+          "district": null,
+          "police_station": "قسم شرطة ثان الشيخ زايد",
+          "region": "القاهرة الكبرى",
+          "country": "مصر"
+        }
+      }
+    ],
+    "items": [
+      {
+        "item_category": "weapon",
+        "item_type": "بنادق آلية، خرطوش",
+        "quantity": 10,
+        "unit": null,
+        "status": "seized",
+        "description": null
+      },
+      {
+        "item_category": "ammunition",
+        "item_type": "طلقات مختلفة الأعيرة",
+        "quantity": null,
+        "unit": null,
+        "status": "seized",
+        "description": null
+      }
+    ],
+    "fact_incident": {
+      "incident_count": 1,
+      "suspect_count": 10,
+      "victim_count": null,
+      "injury_count": 3,
+      "death_count": 5,
+      "arrested_count": null,
+      "financial_value": null,
+      "financial_value_basis": null,
+      "legal_action": "تم اتخاذ الإجراءات القانونية وتولت النيابة العامة التحقيق",
+      "investigation_status": "prosecution_investigating",
+      "incident_date_text": null,
+      "description": "أسفرت المواجهة عن مقتل 5 عناصر وإصابة 3 آخرين ونقلهم للمستشفى. كما تم ضبط 10 بنادق وآلية وكمية من الطلقات.",
+      "seized_item_count": 2,
+      "is_criminal_incident": true
+    }
+  },
+  {
+    "id": "21d70846-38d5-4521-95b9-749eebe076d8",
+    "extracted_at": "2026-10-15T03:26:39",
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v3-erd",
+    "needs_review": [
+      "item_quantity_without_unit"
+    ],
+    "dim_news": {
+      "source_news_id": "21d70846-38d5-4521-95b9-749eebe076d8",
+      "title": "كشف ملابسات منشور مدعوم بمقطع فيديو تم تداوله بمواقع التواصل الإجتماعى",
+      "publication_date": null,
+      "source_url": null,
+      "image_url": null,
+      "section_id": null,
+      "paragraphs_count": null,
+      "raw_text_reference": "sample_news.json#21d70846-38d5-4521-95b9-749eebe076d8",
+      "ingested_at": null
+    },
+    "dim_date": null,
+    "dim_location": {
+      "governorate": "القاهرة",
+      "city": "القاهرة",
+      "district": "مدينة نصر",
+      "police_station": "قسم شرطة ثالث مدينة نصر",
+      "region": "القاهرة الكبرى",
+      "country": "مصر",
+      "location_text": "أحد الشوارع بدائرة قسم شرطة ثالث مدينة نصر"
+    },
+    "dim_crime_type": {
+      "crime_category": "theft_robbery",
+      "crime_subcategory": "سرقة",
+      "crime_type": "سرقة هاتف محمول ومبلغ مالي",
+      "description": "سرقة هاتف محمول ومبلغ مالي من القائم على النشر (طالب) بواسطة مجموعة من 4 أشخاص يحملون جنسية إحدى الدول"
+    },
+    "secondary_crimes": [],
+    "dim_event": {
+      "event_type": "viral_claim_investigation",
+      "event_description": "كشف ملابسات منشور مدعوم بمقطع فيديو تم تداوله بمواقع التواصل الاجتماعي"
+    },
+    "persons": [
+      {
+        "person_role": "suspect",
+        "count": 4,
+        "person_description": "أشخاص يحملون جنسية إحدى الدول",
+        "gender": "unknown",
+        "age": null,
+        "occupation": null,
+        "has_criminal_record": null,
+        "description": null,
+        "residence_location": {
+          "governorate": "القاهرة",
+          "city": null,
+          "district": null,
+          "police_station": null,
+          "region": "القاهرة الكبرى",
+          "country": "مصر"
+        }
+      },
+      {
+        "person_role": "victim",
+        "count": 1,
+        "person_description": "القائم على النشر (طالب)",
+        "gender": "male",
+        "age": null,
+        "occupation": "طالب",
+        "has_criminal_record": null,
+        "description": null,
+        "residence_location": {
+          "governorate": null,
+          "city": null,
+          "district": null,
+          "police_station": null,
+          "region": null,
+          "country": "مصر"
+        }
+      }
+    ],
+    "items": [
+      {
+        "item_category": "phones_electronics",
+        "item_type": "هاتف محمول",
+        "description": "الهاتف المحمول المستولى عليه",
+        "quantity": 1,
+        "unit": null,
+        "status": "recovered"
+      }
+    ],
+    "fact_incident": {
+      "incident_count": 1,
+      "suspect_count": 4,
+      "victim_count": 1,
+      "injury_count": null,
+      "death_count": null,
+      "arrested_count": 4,
+      "financial_value": null,
+      "financial_value_basis": null,
+      "legal_action": "تم اتخاذ الإجراءات القانونية وتولت النيابة العامة التحقيق",
+      "investigation_status": "prosecution_investigating",
+      "incident_date_text": "20/ الجارى",
+      "description": "تم ضبط 4 أشخاص متهمين بسرقة هاتف محمول ومبلغ مالي من طالب في القاهرة، واعترفوا بالواقعة وتم اتخاذ الإجراءات القانونية.",
+      "seized_item_count": 1,
+      "is_criminal_incident": true
+    }
+  },
+  {
+    "id": "6a427102-724a-435d-b01d-c86059ca6512",
+    "extracted_at": "2026-10-15T03:26:52",
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v3-erd",
+    "needs_review": [],
+    "dim_news": {
+      "source_news_id": "6a427102-724a-435d-b01d-c86059ca6512",
+      "title": "ضبط أكثر من طن من المواد المخدرة و35 ألف قرص لعقار الكبتاجون المخدر بالإسكندرية",
+      "publication_date": null,
+      "source_url": null,
+      "image_url": null,
+      "section_id": null,
+      "paragraphs_count": null,
+      "raw_text_reference": "sample_news.json#6a427102-724a-435d-b01d-c86059ca6512",
+      "ingested_at": null
+    },
+    "dim_date": null,
+    "dim_location": {
+      "governorate": "الإسكندرية",
+      "city": "الإسكندرية",
+      "district": null,
+      "police_station": null,
+      "region": "الإسكندرية والساحل الشمالي",
+      "country": "مصر",
+      "location_text": "محافظة الإسكندرية"
+    },
+    "dim_crime_type": {
+      "crime_category": "drugs",
+      "crime_subcategory": "حيازة وتجارة مخدرات",
+      "crime_type": "حيازة مخدرات بقصد الاتجار",
+      "description": "تم ضبط أكثر من طن من مخدر الحشيش، كمية من مخدر الكوكايين، 35 ألف قرص من عقار الكبتاجون، و4 قطع أسلحة نارية متنوعة. تقدر القيمة المالية للمضبوطات بحوالى 182 مليون جنيه."
+    },
+    "secondary_crimes": [],
+    "dim_event": {
+      "event_type": "arrest_operation",
+      "event_description": "ضبط تشكيل عصابي يهدف إلى جلب كميات كبيرة من المخدرات وإعداد مخازن سرية في الإسكندرية."
+    },
+    "persons": [
+      {
+        "person_role": "suspect",
+        "count": null,
+        "person_description": "عناصر جنائية شديدة الخطورة ضمن تشكيل عصابي",
+        "gender": "unknown",
+        "age": null,
+        "occupation": null,
+        "has_criminal_record": null,
+        "description": null,
+        "residence_location": {
+          "governorate": "الإسكندرية",
+          "city": null,
+          "district": null,
+          "police_station": null,
+          "region": "الإسكندرية والساحل الشمالي",
+          "country": "مصر"
+        }
+      }
+    ],
+    "items": [
+      {
+        "item_category": "drugs",
+        "item_type": "حشيش",
+        "quantity": null,
+        "unit": "طن",
+        "status": "seized",
+        "description": "أكثر من طن من مخدر الحشيش"
+      },
+      {
+        "item_category": "drugs",
+        "item_type": "كوكايين",
+        "quantity": null,
+        "unit": null,
+        "status": "seized",
+        "description": "كمية من مخدر الكوكايين"
+      },
+      {
+        "item_category": "drugs",
+        "item_type": "كبتاجون",
+        "quantity": 35000,
+        "unit": "قرص",
+        "status": "seized",
+        "description": "35 ألف قرص لعقار الكبتاجون المخدر"
+      },
+      {
+        "item_category": "weapon",
+        "item_type": "أسلحة نارية متنوعة",
+        "quantity": 4,
+        "unit": "قطعة",
+        "status": "seized",
+        "description": "4 قطع أسلحة نارية متنوعة"
+      }
+    ],
+    "fact_incident": {
+      "incident_count": 1,
+      "suspect_count": null,
+      "victim_count": null,
+      "injury_count": null,
+      "death_count": null,
+      "arrested_count": null,
+      "financial_value": 182000000,
+      "financial_value_basis": "seized_goods_value",
+      "legal_action": "تم اتخاذ الإجراءات القانونية",
+      "investigation_status": "legal_action_taken",
+      "incident_date_text": null,
+      "description": "ضبط تشكيل عصابي يهدف إلى جلب مخدرات وإعداد مخازن سرية في الإسكندرية، مع ضبط كميات كبيرة من المخدرات والأسلحة.",
+      "seized_item_count": 4,
+      "is_criminal_incident": true
+    }
+  },
+  {
+    "id": "089d508b-3975-4c73-a570-7de9e8d945d3",
+    "extracted_at": "2026-10-15T03:27:27",
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v3-erd",
+    "needs_review": [],
+    "dim_news": {
+      "source_news_id": "089d508b-3975-4c73-a570-7de9e8d945d3",
+      "title": "إتخاذ الإجراءات القانونيـة حيـال أحد العناصر الجنائية لقيامه بغسـل 20 مليون جنيه",
+      "publication_date": null,
+      "source_url": null,
+      "image_url": null,
+      "section_id": null,
+      "paragraphs_count": null,
+      "raw_text_reference": "sample_news.json#089d508b-3975-4c73-a570-7de9e8d945d3",
+      "ingested_at": null
+    },
+    "dim_date": null,
+    "dim_location": {
+      "governorate": null,
+      "city": null,
+      "district": null,
+      "police_station": null,
+      "region": null,
+      "country": "مصر",
+      "location_text": null
+    },
+    "dim_crime_type": {
+      "crime_category": "financial_crimes",
+      "crime_subcategory": "غسل أموال",
+      "crime_type": "غسل أموال من نشاط الهجرة غير الشرعية",
+      "description": null
+    },
+    "secondary_crimes": [],
+    "dim_event": {
+      "event_type": "administrative",
+      "event_description": "إتخاذ الإجراءات القانونية حيال عنصر جنائي لقيامهم بغسل 20 مليون جنيه من نشاطه الإجرامي في مجال الهجرة."
+    },
+    "persons": [
+      {
+        "person_role": "suspect",
+        "count": 1,
+        "person_description": "عنصر جنائي",
+        "gender": "unknown",
+        "age": null,
+        "occupation": null,
+        "has_criminal_record": null,
+        "description": null,
+        "residence_location": {
+          "governorate": null,
+          "city": null,
+          "district": null,
+          "police_station": null,
+          "region": null,
+          "country": "مصر"
+        }
+      }
+    ],
+    "items": [],
+    "fact_incident": {
+      "incident_count": 1,
+      "suspect_count": 1,
+      "victim_count": null,
+      "injury_count": null,
+      "death_count": null,
+      "arrested_count": null,
+      "financial_value": 20000000,
+      "financial_value_basis": "laundered_amount",
+      "legal_action": "إتخاذ الإجراءات القانونية حيال العنصر الجنائي",
+      "investigation_status": "not_stated",
+      "incident_date_text": null,
+      "description": "قامت الإدارة العامة لمكافحة جرائم الأموال العامة باتخاذ إجراءات قانونية ضد عنصر جنائي لقيامهم بغسل 20 مليون جنيه من نشاطه الإجرامي في مجال الهجرة غير الشرعية.",
+      "seized_item_count": 0,
+      "is_criminal_incident": true
+    }
+  },
+  {
+    "id": "40a84621-838d-4b77-8a5a-099586875024",
+    "extracted_at": "2026-10-15T03:27:35",
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v3-erd",
+    "needs_review": [],
+    "dim_news": {
+      "source_news_id": "40a84621-838d-4b77-8a5a-099586875024",
+      "title": " صرح مصدر أمنى بأنه تم إنهاء خدمة فرد شرطة",
+      "publication_date": null,
+      "source_url": null,
+      "image_url": null,
+      "section_id": null,
+      "paragraphs_count": null,
+      "raw_text_reference": "sample_news.json#40a84621-838d-4b77-8a5a-099586875024",
+      "ingested_at": null
+    },
+    "dim_date": null,
+    "dim_location": {
+      "governorate": "القاهرة",
+      "city": null,
+      "district": null,
+      "police_station": null,
+      "region": "القاهرة الكبرى",
+      "country": "مصر",
+      "location_text": "إحدى محطات السكك الحديدية بالقاهرة"
+    },
+    "dim_crime_type": {
+      "crime_category": "non_criminal",
+      "crime_subcategory": "غير جنائي",
+      "crime_type": "غير جنائي",
+      "description": null
+    },
+    "secondary_crimes": [],
+    "dim_event": {
+      "event_type": "administrative",
+      "event_description": "إنهاء خدمة فرد شرطة بسبب تجاوز مع أحد المواطنين في محطة سكك حديدية."
+    },
+    "persons": [
+      {
+        "person_role": "official",
+        "count": 1,
+        "person_description": "فرد شرطة",
+        "gender": "unknown",
+        "age": null,
+        "occupation": "شرطي",
+        "has_criminal_record": null,
+        "description": null,
+        "residence_location": {
+          "governorate": null,
+          "city": null,
+          "district": null,
+          "police_station": null,
+          "region": null,
+          "country": "مصر"
+        }
+      }
+    ],
+    "items": [],
+    "fact_incident": {
+      "incident_count": 0,
+      "suspect_count": null,
+      "victim_count": null,
+      "injury_count": null,
+      "death_count": null,
+      "arrested_count": null,
+      "financial_value": null,
+      "financial_value_basis": null,
+      "legal_action": "إنهاء خدمة",
+      "investigation_status": "not_stated",
+      "incident_date_text": null,
+      "description": "تم إنهاء خدمة فرد شرطة بسبب تجاوز مع أحد المواطنين في محطة سكك حديدية بالقاهرة.",
+      "seized_item_count": 0,
+      "is_criminal_incident": false
+    }
+  },
+  {
+    "id": "66a0a5fa-642d-417c-be02-e56fa28f7a0b",
+    "extracted_at": "2026-10-15T03:28:06",
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v3-erd",
+    "needs_review": [],
+    "dim_news": {
+      "source_news_id": "66a0a5fa-642d-417c-be02-e56fa28f7a0b",
+      "title": "كشف ملابسات مقطع فيديو تم تداوله بمواقع التواصل الإجتماعى",
+      "publication_date": null,
+      "source_url": null,
+      "image_url": null,
+      "section_id": null,
+      "paragraphs_count": null,
+      "raw_text_reference": "sample_news.json#66a0a5fa-642d-417c-be02-e56fa28f7a0b",
+      "ingested_at": null
+    },
+    "dim_date": null,
+    "dim_location": {
+      "governorate": "المنوفية",
+      "city": null,
+      "district": null,
+      "police_station": "مركز شرطة شبين الكوم",
+      "region": "الدلتا",
+      "country": "مصر",
+      "location_text": "دائرة مركز شرطة شبين الكوم"
+    },
+    "dim_crime_type": {
+      "crime_category": "false_news_cyber",
+      "crime_subcategory": "ادعاءات كاذبة",
+      "crime_type": "ادعاء كذب عن تعدي ضابط على سيدة وزوجها",
+      "description": "تم إثبات عدم صحة الادعاءات بأن أحد ضباط الشرطة تعدى على السيدة وزوجها خلال مشاجرة في دائرة مركز شرطة شبين الكوم."
+    },
+    "secondary_crimes": [],
+    "dim_event": {
+      "event_type": "viral_claim_investigation",
+      "event_description": "كشف ملابسات مقطع فيديو تم تداوله على مواقع التواصل الاجتماعي وتبين أن الادعاءات بشأن تعدي ضابط على سيدة وزوجها غير صحيحة."
+    },
+    "persons": [
+      {
+        "person_role": "suspect",
+        "count": 1,
+        "person_description": "القائمة على النشر (سيدة)",
+        "gender": "female",
+        "age": null,
+        "occupation": null,
+        "has_criminal_record": null,
+        "description": null,
+        "residence_location": {
+          "governorate": "المنوفية",
+          "city": null,
+          "district": null,
+          "police_station": null,
+          "region": "الدلتا",
+          "country": "مصر"
+        }
+      },
+      {
+        "person_role": "suspect",
+        "count": 1,
+        "person_description": "زوجها (رجل)",
+        "gender": "male",
+        "age": null,
+        "occupation": null,
+        "has_criminal_record": null,
+        "description": null,
+        "residence_location": {
+          "governorate": "المنوفية",
+          "city": null,
+          "district": null,
+          "police_station": null,
+          "region": "الدلتا",
+          "country": "مصر"
+        }
+      },
+      {
+        "person_role": "official",
+        "count": 1,
+        "person_description": "ضابط الشرطة في مركز شرطة شبين الكوم",
+        "gender": "male",
+        "age": null,
+        "occupation": "ضابط شرطة",
+        "has_criminal_record": null,
+        "description": null,
+        "residence_location": {
+          "governorate": "المنوفية",
+          "city": null,
+          "district": null,
+          "police_station": null,
+          "region": "الدلتا",
+          "country": "مصر"
+        }
+      }
+    ],
+    "items": [],
+    "fact_incident": {
+      "incident_count": 1,
+      "suspect_count": 2,
+      "victim_count": 0,
+      "injury_count": 0,
+      "death_count": 0,
+      "arrested_count": null,
+      "financial_value": null,
+      "financial_value_basis": null,
+      "legal_action": null,
+      "investigation_status": "prosecution_investigating",
+      "incident_date_text": null,
+      "description": "تم اتخاذ الإجراءات القانونية وتولت النيابة العامة التحقيق في الادعاءات الكاذبة.",
+      "seized_item_count": 0,
+      "is_criminal_incident": true
+    }
+  },
+  {
+    "id": "52032953-9ac3-47f9-8a0d-81d70ec377e8",
+    "extracted_at": "2026-10-15T03:28:49",
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v3-erd",
+    "needs_review": [
+      "item_quantity_without_unit"
+    ],
+    "dim_news": {
+      "source_news_id": "52032953-9ac3-47f9-8a0d-81d70ec377e8",
+      "title": "كشف ملابسات مقطع فيديو تم تداوله بمواقع التواصل الإجتماعى تضمن قيام أحد الأشخاص بإطلاق أعيرة نارية تجاه عدد من الأشخاص بالجيزة",
+      "publication_date": null,
+      "source_url": null,
+      "image_url": null,
+      "section_id": null,
+      "paragraphs_count": null,
+      "raw_text_reference": "sample_news.json#52032953-9ac3-47f9-8a0d-81d70ec377e8",
+      "ingested_at": null
+    },
+    "dim_date": null,
+    "dim_location": {
+      "governorate": "الجيزة",
+      "city": null,
+      "district": null,
+      "police_station": "مركز شرطة أبو النمرس",
+      "region": "القاهرة الكبرى",
+      "country": "مصر",
+      "location_text": "الجيزة، أمام قطعة أرض زراعية"
+    },
+    "dim_crime_type": {
+      "crime_category": "weapons_firearms",
+      "crime_subcategory": "إطلاق أعيرة نارية",
+      "crime_type": "إطلاق أعيرة نارية غير مرخصة",
+      "description": "إطلاق أعيرة نارية من بندقية آلية تجاه ثلاثة أشخاص نتيجة مشاجرة حول ملكية قطعة أرض."
+    },
+    "secondary_crimes": [],
+    "dim_event": {
+      "event_type": "viral_claim_investigation",
+      "event_description": "كشف ملابسات مقطع فيديو تم تداوله على مواقع التواصل الاجتماعي يُظهر شخصًا يطلق أعيرة نارية تجاه عدد من الأشخاص في الجيزة."
+    },
+    "persons": [
+      {
+        "person_role": "suspect",
+        "count": 1,
+        "person_description": "سائق - مقيم بذات المركز",
+        "gender": "unknown",
+        "age": null,
+        "occupation": "سائق",
+        "has_criminal_record": null,
+        "description": null,
+        "residence_location": {
+          "governorate": "الجيزة",
+          "city": null,
+          "district": null,
+          "police_station": null,
+          "region": "القاهرة الكبرى",
+          "country": "مصر"
+        }
+      },
+      {
+        "person_role": "victim",
+        "count": 3,
+        "person_description": "مقيم بدائرة المركز",
+        "gender": "unknown",
+        "age": null,
+        "occupation": null,
+        "has_criminal_record": null,
+        "description": null,
+        "residence_location": {
+          "governorate": "الجيزة",
+          "city": null,
+          "district": null,
+          "police_station": null,
+          "region": "القاهرة الكبرى",
+          "country": "مصر"
+        }
+      }
+    ],
+    "items": [
+      {
+        "item_category": "weapon",
+        "item_type": "بندقية آلية",
+        "description": "بندقية آلية بحوزة المتهم",
+        "quantity": 1,
+        "unit": null,
+        "status": "seized"
+      }
+    ],
+    "fact_incident": {
+      "incident_count": 1,
+      "suspect_count": 1,
+      "victim_count": 3,
+      "injury_count": 3,
+      "death_count": null,
+      "arrested_count": 1,
+      "financial_value": null,
+      "financial_value_basis": null,
+      "legal_action": "تم إتخاذ الإجراءات القانونية",
+      "investigation_status": "legal_action_taken",
+      "incident_date_text": "21/ الجارى",
+      "description": "بلغ مركز شرطة أبو النمرس بالجيزة عن ثلاثة مصابين (اثنان منهم بإعيرة نارية والثالث بجرح قطعي) بعد مشاجرة حول قطعة أرض. تم ضبط المتهم وبندقيته الآلية واتخاذ الإجراءات القانونية.",
+      "seized_item_count": 1,
+      "is_criminal_incident": true
+    }
+  }
+]

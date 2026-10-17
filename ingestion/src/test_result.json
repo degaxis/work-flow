@@ -1,0 +1,155 @@
+[
+  {
+    "id": "test_gang",
+    "published_at": null,
+    "extracted_at": "2026-10-12T01:11:21",
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v2-generic",
+    "needs_review": [],
+    "data": {
+      "incident_type": "thuggery_land_grab",
+      "incident_subtype_ar": null,
+      "incident_date_text": null,
+      "location": {
+        "governorate": "الجيزة",
+        "place_description": "منطقة زراعية بدائرة قسم شرطة ثان الشيخ زايد",
+        "police_station": "قسم شرطة ثان الشيخ زايد"
+      },
+      "persons": [
+        {
+          "role": "suspect",
+          "status": "killed",
+          "count": 5,
+          "age": null,
+          "gender": "unknown",
+          "occupation": null,
+          "residence": null,
+          "prior_record": "مسبق إتهامهم والحكم عليهم فى جنايات مخدرات، سرقة بالإكراه، شروع فى قتل، سلاح نارى، عاهة مستديمة، تبوير أرض زراعية",
+          "notes": null
+        },
+        {
+          "role": "suspect",
+          "status": "injured",
+          "count": 3,
+          "age": null,
+          "gender": "unknown",
+          "occupation": null,
+          "residence": null,
+          "prior_record": "مسبق إتهامهم والحكم عليهم فى جنايات مخدرات، سرقة بالإكراه، شروع فى قتل، سلاح نارى، عاهة مستديمة، تبوير أرض زراعية",
+          "notes": null
+        },
+        {
+          "role": "suspect",
+          "status": "arrested",
+          "count": null,
+          "age": null,
+          "gender": "unknown",
+          "occupation": null,
+          "residence": null,
+          "prior_record": "مسبق إتهامهم والحكم عليهم فى جنايات مخدرات، سرقة بالإكراه، شروع فى قتل، سلاح نارى، عاهة مستديمة، تبوير أرض زراعية",
+          "notes": null
+        }
+      ],
+      "seized_items": [
+        {
+          "category": "weapon",
+          "description": "بنادق آلية وخرطوش",
+          "quantity": 10
+        },
+        {
+          "category": "ammunition",
+          "description": "طلقات مختلفة الأعيرة",
+          "quantity": null
+        }
+      ],
+      "agencies": [
+        "قطاع الأمن العام",
+        "أجهزة الوزارة المعنية",
+        "قطاع الأمن المركزي",
+        "النيابة العامة"
+      ],
+      "legal_status": null,
+      "extra_details": [
+        {
+          "key": "method_of_crime",
+          "value": "البلطجة وفرض السيطرة على الأراضي الزراعية"
+        },
+        {
+          "key": "amount_of_money",
+          "value": "مبالغ مالية من ملاك الأراضي كإتاوات"
+        },
+        {
+          "key": "motive",
+          "value": "التحكم في الأراضي الزراعية"
+        }
+      ],
+      "summary_ar": "قُتل 5 من عناصر بؤرة إجرامية مكوّنة من 10 مشتبه بهم كانوا يمارسون بلطجة واستيلاء على أراضٍ زراعية في الجيزة، وأُصيب 3 آخرين، وتم ضبط أسلحة نارية تشمل 10 بنادق وآلاف الطلقات."
+    }
+  },
+  {
+    "id": "test_missing_girl",
+    "published_at": null,
+    "extracted_at": "2026-10-12T01:11:24",
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v2-generic",
+    "needs_review": [],
+    "data": {
+      "incident_type": "missing_person",
+      "incident_subtype_ar": null,
+      "incident_date_text": "13/ الجارى",
+      "location": {
+        "governorate": "الجيزة",
+        "place_description": "منطقة العجمى بالإسكندرية",
+        "police_station": "مركز شرطة الصف"
+      },
+      "persons": [
+        {
+          "role": "victim",
+          "status": "rescued",
+          "count": 1,
+          "age": 16,
+          "gender": "female",
+          "occupation": "طالبة",
+          "residence": "دائرة المركز",
+          "prior_record": null,
+          "notes": null
+        },
+        {
+          "role": "suspect",
+          "status": "arrested",
+          "count": 1,
+          "age": null,
+          "gender": "unknown",
+          "occupation": "فرد أمن بشركة خاصة",
+          "residence": "دائرة مركز شرطة قليوب",
+          "prior_record": null,
+          "notes": null
+        },
+        {
+          "role": "reporter",
+          "status": "unknown",
+          "count": 1,
+          "age": null,
+          "gender": "female",
+          "occupation": "ربة منزل",
+          "residence": "دائرة المركز",
+          "prior_record": null,
+          "notes": null
+        }
+      ],
+      "seized_items": [],
+      "agencies": [
+        "مركز شرطة الصف",
+        "مركز شرطة قليوب"
+      ],
+      "legal_status": null,
+      "extra_details": [
+        {
+          "key": "reason_of_disappearance",
+          "value": "ترك المنزل بمحض إرادتها"
+        }
+      ],
+      "summary_ar": "تم العثور على الفتاة البالغة 16 عاماً في منطقة العجمي بالإسكندرية بعد أن أبلغت أمها الشرطة في مركز شرطة الصف بالجيزة، وتم ضبط صاحبها الأمني من شركة خاصة."
+    }
+  }
+]
