@@ -14,7 +14,7 @@ Thumbs.db
 **/.env
 
 # 3. Output Data & Temporary Files
-*.jsonl
+
 *.bak
 
 # 4. Allow Master Dataset ONLY
