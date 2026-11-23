@@ -22,7 +22,7 @@ Thumbs.db
 !ingestion/data/bronze_crime_all_news
 
 # 5. Ignore ALL files in ingestion/src by default
-ingestion/src/*
+
 
 # 6. Un-ignore ONLY the required container scripts
 !ingestion/src/extract_crime.py
