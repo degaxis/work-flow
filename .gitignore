@@ -27,3 +27,10 @@ Thumbs.db
 # 6. Un-ignore ONLY the required container scripts
 !ingestion/src/extract_crime.py
 !ingestion/src/merge_results.py
+# airflow (generated / secrets)
+airflow/.env
+airflow/logs/
+airflow/config/
+airflow/plugins/
+**/__pycache__/
+*.Zone.Identifier
