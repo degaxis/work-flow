@@ -14,7 +14,7 @@ Thumbs.db
 **/.env
 
 # 3. Output Data & Temporary Files
-*.jsonl
+
 *.bak
 
 # 4. Allow Master Dataset ONLY
@@ -22,8 +22,15 @@ Thumbs.db
 !ingestion/data/bronze_crime_all_news
 
 # 5. Ignore ALL files in ingestion/src by default
-ingestion/src/*
+
 
 # 6. Un-ignore ONLY the required container scripts
 !ingestion/src/extract_crime.py
 !ingestion/src/merge_results.py
+# airflow (generated / secrets)
+airflow/.env
+airflow/logs/
+airflow/config/
+airflow/plugins/
+**/__pycache__/
+*.Zone.Identifier
